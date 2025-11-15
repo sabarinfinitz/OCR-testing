@@ -1,0 +1,11 @@
+# Ignore uploads directory
+uploads/
+
+# Ignore Python bytecode caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ignore virtual environment for OCR
+ocrenv/
+
